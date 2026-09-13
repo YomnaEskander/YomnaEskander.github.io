@@ -1,6 +1,6 @@
 ---
 title: Hello, I'm Yomna
-date: 2026-09-14 00:00:00 +0200
+date: 2026-09-14 00:01:00 +0200
 categories: [Personal]
 tags: [intro]
 ---
